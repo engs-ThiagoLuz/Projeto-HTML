@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Inscrição - Som & Luz</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+      margin: 20px;
+    }
+
+    h1 {
+      color: #4a00e0;
+      text-align: center;
+    }
+
+    h2 {
+      color: #333;
+    }
+
+    img, video, audio {
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    table {
+      background-color: white;
+      border-collapse: collapse;
+    }
+
+    th {
+      background-color: #4a00e0;
+      color: white;
+    }
+
+    th, td {
+      padding: 8px;
+      border: 1px solid black;
+    }
+
+    form {
+      background-color: white;
+      padding: 15px;
+      width: 300px;
+    }
+
+    button {
+      background-color: #4a00e0;
+      color: white;
+      border: none;
+      padding: 8px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #6a2cff;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <h1>Festival Som & Luz</h1>
+
+  <h2>Imagem</h2>
+  <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=60" width="300">
+
+  <h2>Vídeo</h2>
+  <video width="300" controls>
+    <source src="https://cdn.pixabay.com/video/2026/01/08/326677_tiny.mp4">
+  </video>
+
+  <h2>Áudio</h2>
+  <audio controls>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">
+  </audio>
+
+  <h2>Horários</h2>
+  <table>
+    <tr>
+      <th>Horário</th>
+      <th>Atração</th>
+    </tr>
+    <tr>
+      <td>18:00</td>
+      <td>DJ BeatWave</td>
+    </tr>
+    <tr>
+      <td>20:00</td>
+      <td>Banda Neon City</td>
+    </tr>
+  </table>
+
+  <h2>Inscrição</h2>
+  <form>
+
+    Nome:<br>
+    <input type="text"><br><br>
+
+    Email:<br>
+    <input type="email"><br><br>
+
+    Telefone:<br>
+    <input type="tel"><br><br>
+
+    Tipo de ingresso:<br>
+    <input type="radio" name="ingresso"> Pista<br>
+    <input type="radio" name="ingresso"> VIP<br>
+    <input type="radio" name="ingresso"> Camarote<br><br>
+
+    <input type="checkbox"> Receber atualizações via e-mail<br><br>
+
+    <button>Enviar</button>
+
+  </form>
+
+</body>
+</html>
